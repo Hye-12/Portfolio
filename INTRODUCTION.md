@@ -138,10 +138,10 @@ Docker 기반 컨테이너 환경 구축 프로젝트
 
 ## Certifications
 
-* Network Administrator Level 2
-* Linux Master Level 2
+* 네트워크관리사 2
+* 리눅스마스터 2
 * SQLD
-* Engineer Information Processing (Written)
+* 정보처리기사 (필기)
 
 ---
 
